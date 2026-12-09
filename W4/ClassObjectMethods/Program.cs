@@ -85,7 +85,6 @@
             }
             else
             {
-                   System.Diagnostics.Debugger.Break();   // debugger yaha rokincha
                 double buggyPercentage = marks / total * 100;          // BUG: pahile integer division huncha
                 double correctPercentage = (double)marks / total * 100;
 
